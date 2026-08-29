@@ -1,0 +1,63 @@
+#I did this project on freecodecamp I Got an example website and the assignment was to buil an own survey that looks like the example.
+It was fun to give it my own twist. The html part was easy but i found the css part a bit hard,and to be honest I searched up a bit 
+about what the margins should be and how to fix the background image.
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <title>Registration Form</title>
+    <link rel="stylesheet" href="styles.css" />
+   
+  </head>
+  <body>
+    <h1 id="title"> HoneyBadger Quiz</h1>
+    <p id="description"> A short quiz about honeybadgers</p>
+    <fieldset>
+    <form id="survey-form">
+    <label for="name" id="name-label"> Name: <input id="name" required placeholder="Enter your name" type="text"  >
+</input></label>
+    <label for="email" id="email-label">  Email: <input id="email" required placeholder="Enter your email" type="email" > </input></label>
+     <label for="number" id="number-label"> Age: <input id="number" placeholder= "Age" type="number" min="15" max="99"> </input</label>
+  Where did you find the survey?<select id="dropdown" required>
+    <option>Select one</option><option>Github</optoion>
+<option>LinkedIn</optoion>
+<option>Social media</optoion>
+  </select>
+  </fieldset>
+  <fieldset>
+  <label id="first question">What is the honey badger famous for being?<input type="radio"
+name="first question" value="first question">Very shy</input>
+<input type="radio" name="first question" value="first question"> Fearless</input>
+<input type="radio" name="first question" value="first question"> Extremely slow</input> </label>
+</fieldset>
+<fieldset>
+<label id="second question">Where do honey badgers mainly live?
+<input type="radio" name="second question"
+value="second question"> Africa</input>
+<input type="radio" name="second question"
+value="second question"> Europe</input>
+<input type="radio" name="second question" value="second question"> Antartica</input>
+</label>
+</fieldset>
+<fieldset>
+      <label id="third question"> Which characteristic best matches a honey badger?
+  <input name="third quetion" value="third quetion" type="checkbox">Fragile</input>
+   <input name="third quetion" type="checkbox" value="third quetion" >Shy</input>
+    <input name="third quetion" type="checkbox" value="third quetion" >Tough</input>
+     <input name="third quetion" type="checkbox" value="third quetion" >Intelligent</input>
+     <input name="third quetion" type="checkbox" value="third quetion" >Lazy</input></label
+      </label>
+     <label id="user">
+      </fieldset>
+      <fieldset>
+      What is your favorite animal? <textarea value="user"></textarea></fieldset>
+      <fieldset>
+     <label>
+      <input type="submit" id="submit"></input>
+    
+     </label>
+    </fieldset>
+    </form>
+  
+</body>
+
